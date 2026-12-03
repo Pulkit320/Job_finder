@@ -1,6 +1,6 @@
 # Job Finder Bot - Execution & Intelligence Report
 
-**Generated At:** `2026-12-01 13:09:33`
+**Generated At:** `2026-12-03 22:55:01`
 
 ---
 
@@ -8,8 +8,8 @@
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Jobs in Database** | `90` |
-| **New Jobs Added (This Run)** | `2` |
+| **Total Jobs in Database** | `91` |
+| **New Jobs Added (This Run)** | `1` |
 | **Verification Status** | `100% Passed Health Check` |
 
 ---
@@ -18,7 +18,7 @@
 
 | Source | Count |
 | :--- | :--- |
-| **Wellfound** | `41` |
+| **Wellfound** | `42` |
 | **Y Combinator Jobs** | `26` |
 | **Greenhouse** | `13` |
 | **Workday** | `10` |
@@ -29,7 +29,7 @@
 
 | Classification | Count |
 | :--- | :--- |
-| **Major Job Board** | `51` |
+| **Major Job Board** | `52` |
 | **Suspicious** | `29` |
 | **Third-party Aggregator** | `10` |
 
@@ -39,7 +39,7 @@
 
 | Type | Count |
 | :--- | :--- |
-| **Unknown** | `54` |
+| **Unknown** | `55` |
 | **Remote** | `32` |
 | **Onsite** | `4` |
 
@@ -49,6 +49,7 @@
 
 | Job Title | Company | Location | Source | Application Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Software Engineer - Javascript** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/3171258-software-engineer-javascript) |
 | **Full-Stack Software Engineer - AI&ML integration** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5105646-full-stack-software-engineer-ai-ml-integration) |
 | **Founding AI Engineer — RL Environments & Evals** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5143305-founding-ai-engineer-rl-environments-evals) |
 | **Software Engineer in Test** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5137546-software-engineer-in-test) |
@@ -68,4 +69,3 @@
 | **Software Engineer - Backend** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4844774-software-engineer-backend) |
 | **NeuromorphicBuilding robots to automate wetlabsRobotics Software EngineerFull-time · San Francisco, CA · $150K - $200K** | YC Startup | India / Remote | Y Combinator Jobs | [Apply Here](https://www.workatastartup.com/jobs/123107) |
 | **Machine Learning Engineer II- ML Systems, Models and Analysis** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4701959-machine-learning-engineer-ii-ml-systems-models-and-analysis) |
-| **Machine Learning Engineer (Voice AI)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4203466-machine-learning-engineer-voice-ai) |
