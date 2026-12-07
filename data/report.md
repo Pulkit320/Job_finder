@@ -1,6 +1,6 @@
 # Job Finder Bot - Execution & Intelligence Report
 
-**Generated At:** `2026-12-05 05:17:37`
+**Generated At:** `2026-12-07 05:17:47`
 
 ---
 
@@ -8,8 +8,8 @@
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Jobs in Database** | `93` |
-| **New Jobs Added (This Run)** | `2` |
+| **Total Jobs in Database** | `96` |
+| **New Jobs Added (This Run)** | `3` |
 | **Verification Status** | `100% Passed Health Check` |
 
 ---
@@ -18,7 +18,7 @@
 
 | Source | Count |
 | :--- | :--- |
-| **Wellfound** | `44` |
+| **Wellfound** | `47` |
 | **Y Combinator Jobs** | `26` |
 | **Greenhouse** | `13` |
 | **Workday** | `10` |
@@ -29,7 +29,7 @@
 
 | Classification | Count |
 | :--- | :--- |
-| **Major Job Board** | `54` |
+| **Major Job Board** | `57` |
 | **Suspicious** | `29` |
 | **Third-party Aggregator** | `10` |
 
@@ -39,7 +39,7 @@
 
 | Type | Count |
 | :--- | :--- |
-| **Unknown** | `56` |
+| **Unknown** | `59` |
 | **Remote** | `33` |
 | **Onsite** | `4` |
 
@@ -49,6 +49,9 @@
 
 | Job Title | Company | Location | Source | Application Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Agentic AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5086022-agentic-ai-engineer) |
+| **AI Engineer, Agents** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5199965-ai-engineer-agents) |
+| **Software Engineer, ManufexOS** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5199979-software-engineer-manufexos) |
 | **Machine Learning Engineer Remote** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/role/r/machine-learning-engineer) |
 | **AI Engineer Jobs** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/role/ai-engineer) |
 | **Software Engineer - Javascript** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/3171258-software-engineer-javascript) |
@@ -66,6 +69,3 @@
 | **Software Engineer (India Only)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5105633-software-engineer-india-only) |
 | **Junior Software Engineer ( Fresher India Only)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5133192-junior-software-engineer-fresher-india-only) |
 | **Voice AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4824688-voice-ai-engineer) |
-| **Full Stack AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5105659-full-stack-ai-engineer) |
-| **AI Engineer, Enterprise AI Development – Chennai** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5086190-ai-engineer-enterprise-ai-development-chennai) |
-| **Software Engineer - Backend** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4844774-software-engineer-backend) |
