@@ -1,6 +1,6 @@
 # Job Finder Bot - Execution & Intelligence Report
 
-**Generated At:** `2026-12-07 05:17:47`
+**Generated At:** `2026-12-09 08:40:05`
 
 ---
 
@@ -8,8 +8,8 @@
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Jobs in Database** | `96` |
-| **New Jobs Added (This Run)** | `3` |
+| **Total Jobs in Database** | `98` |
+| **New Jobs Added (This Run)** | `2` |
 | **Verification Status** | `100% Passed Health Check` |
 
 ---
@@ -18,7 +18,7 @@
 
 | Source | Count |
 | :--- | :--- |
-| **Wellfound** | `47` |
+| **Wellfound** | `49` |
 | **Y Combinator Jobs** | `26` |
 | **Greenhouse** | `13` |
 | **Workday** | `10` |
@@ -29,7 +29,7 @@
 
 | Classification | Count |
 | :--- | :--- |
-| **Major Job Board** | `57` |
+| **Major Job Board** | `59` |
 | **Suspicious** | `29` |
 | **Third-party Aggregator** | `10` |
 
@@ -39,8 +39,8 @@
 
 | Type | Count |
 | :--- | :--- |
-| **Unknown** | `59` |
-| **Remote** | `33` |
+| **Unknown** | `60` |
+| **Remote** | `34` |
 | **Onsite** | `4` |
 
 ---
@@ -49,6 +49,8 @@
 
 | Job Title | Company | Location | Source | Application Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Full Stack Software Engineer Remote** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/role/r/full-stack-software-engineer) |
+| **Software Engineer - Full Stack** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/2810727-software-engineer-full-stack) |
 | **Agentic AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5086022-agentic-ai-engineer) |
 | **AI Engineer, Agents** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5199965-ai-engineer-agents) |
 | **Software Engineer, ManufexOS** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5199979-software-engineer-manufexos) |
@@ -67,5 +69,3 @@
 | **AI Engineer (Azure)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5133358-ai-engineer-azure) |
 | **Full Stack Software Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4677820-full-stack-net-developer) |
 | **Software Engineer (India Only)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5105633-software-engineer-india-only) |
-| **Junior Software Engineer ( Fresher India Only)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5133192-junior-software-engineer-fresher-india-only) |
-| **Voice AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4824688-voice-ai-engineer) |
