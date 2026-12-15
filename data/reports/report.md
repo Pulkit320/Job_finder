@@ -1,6 +1,6 @@
 # Job Finder Bot - Execution & Intelligence Report
 
-**Generated At:** `2026-12-13 10:53:58`
+**Generated At:** `2026-12-15 17:42:37`
 
 ---
 
@@ -8,8 +8,8 @@
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Jobs in Database** | `102` |
-| **New Jobs Added (This Run)** | `0` |
+| **Total Jobs in Database** | `106` |
+| **New Jobs Added (This Run)** | `4` |
 | **Verification Status** | `100% Passed Health Check` |
 
 ---
@@ -18,9 +18,9 @@
 
 | Source | Count |
 | :--- | :--- |
-| **Wellfound** | `53` |
-| **Y Combinator Jobs** | `26` |
-| **Greenhouse** | `13` |
+| **Wellfound** | `55` |
+| **Y Combinator Jobs** | `27` |
+| **Greenhouse** | `14` |
 | **Workday** | `10` |
 
 ---
@@ -29,9 +29,9 @@
 
 | Classification | Count |
 | :--- | :--- |
-| **Major Job Board** | `63` |
-| **Suspicious** | `29` |
-| **Third-party Aggregator** | `10` |
+| **Major Job Board** | `65` |
+| **Suspicious** | `30` |
+| **Third-party Aggregator** | `11` |
 
 ---
 
@@ -39,9 +39,9 @@
 
 | Type | Count |
 | :--- | :--- |
-| **Unknown** | `64` |
-| **Remote** | `34` |
-| **Onsite** | `4` |
+| **Unknown** | `65` |
+| **Remote** | `36` |
+| **Onsite** | `5` |
 
 ---
 
@@ -49,6 +49,10 @@
 
 | Job Title | Company | Location | Source | Application Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **TorusSuperintelligence for InfrastructureAI Engineer (interest in physical infrastructure)Full-time · San Francisco, CA, US · $150K - $250K** | YC Startup | India / Remote | Y Combinator Jobs | [Apply Here](https://www.workatastartup.com/jobs/129853) |
+| **Software Engineer, AI/ML** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5300430-software-engineer-ai-ml) |
+| **Founder's Office (CTO) - Agentic AI Engineer - Gandiva.ai + Colosseum** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4779087-founder-s-office-cto-agentic-ai-engineer-gandiva-ai-colosseum) |
+| **AI Engineer, AI FDE** | Databricks | Bengaluru, India | Greenhouse | [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002) |
 | **Fresher Gen AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5269013-fresher-gen-ai-engineer) |
 | **Fresher Software Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5268994-fresher-software-engineer) |
 | **Frontend Software Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5269002-frontend-software-engineer) |
@@ -65,7 +69,3 @@
 | **Founding AI Engineer — RL Environments & Evals** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5143305-founding-ai-engineer-rl-environments-evals) |
 | **Software Engineer in Test** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5137546-software-engineer-in-test) |
 | **Rust Software Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4473354-rust-software-engineer) |
-| **Machine Learning Engineer - (Founding ML Hire)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5135332-machine-learning-engineer-founding-ml-hire) |
-| **Applied AI Engineer (RAG, Agents & Multilingual AI)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5137377-applied-ai-engineer-rag-agents-multilingual-ai) |
-| **AI Engineer – B2B SaaS (Remote)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5135384-ai-engineer-b2b-saas-remote) |
-| **Software Engineer- iOS SDK Engineer (BLE)** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5105945-software-engineer-ios-sdk-engineer-ble) |
