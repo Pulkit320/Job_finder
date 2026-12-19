@@ -1,6 +1,6 @@
 # Job Finder Bot - Execution & Intelligence Report
 
-**Generated At:** `2026-12-17 03:57:41`
+**Generated At:** `2026-12-19 03:10:56`
 
 ---
 
@@ -8,7 +8,7 @@
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Jobs in Database** | `107` |
+| **Total Jobs in Database** | `108` |
 | **New Jobs Added (This Run)** | `1` |
 | **Verification Status** | `100% Passed Health Check` |
 
@@ -18,7 +18,7 @@
 
 | Source | Count |
 | :--- | :--- |
-| **Wellfound** | `56` |
+| **Wellfound** | `57` |
 | **Y Combinator Jobs** | `27` |
 | **Greenhouse** | `14` |
 | **Workday** | `10` |
@@ -29,7 +29,7 @@
 
 | Classification | Count |
 | :--- | :--- |
-| **Major Job Board** | `67` |
+| **Major Job Board** | `68` |
 | **Suspicious** | `29` |
 | **Third-party Aggregator** | `11` |
 
@@ -39,7 +39,7 @@
 
 | Type | Count |
 | :--- | :--- |
-| **Unknown** | `66` |
+| **Unknown** | `67` |
 | **Remote** | `36` |
 | **Onsite** | `5` |
 
@@ -49,6 +49,7 @@
 
 | Job Title | Company | Location | Source | Application Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Associate Software Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/3405119-associate-software-engineer) |
 | **Software Engineer Internship** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5314831-software-engineer-clone) |
 | **TorusSuperintelligence for InfrastructureAI Engineer (interest in physical infrastructure)Full-time · San Francisco, CA, US · $150K - $250K** | YC Startup | India / Remote | Y Combinator Jobs | [Apply Here](https://www.workatastartup.com/jobs/129853) |
 | **Software Engineer, AI/ML** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5300430-software-engineer-ai-ml) |
@@ -68,4 +69,3 @@
 | **Software Engineer - Javascript** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/3171258-software-engineer-javascript) |
 | **Full-Stack Software Engineer - AI&ML integration** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5105646-full-stack-software-engineer-ai-ml-integration) |
 | **Founding AI Engineer — RL Environments & Evals** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5143305-founding-ai-engineer-rl-environments-evals) |
-| **Software Engineer, Test** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/4670557-software-engineer-test) |
