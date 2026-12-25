@@ -1,6 +1,6 @@
 # Job Finder Bot - Execution & Intelligence Report
 
-**Generated At:** `2026-12-23 04:05:14`
+**Generated At:** `2026-12-25 03:55:45`
 
 ---
 
@@ -8,8 +8,8 @@
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Jobs in Database** | `113` |
-| **New Jobs Added (This Run)** | `5` |
+| **Total Jobs in Database** | `114` |
+| **New Jobs Added (This Run)** | `1` |
 | **Verification Status** | `100% Passed Health Check` |
 
 ---
@@ -18,7 +18,7 @@
 
 | Source | Count |
 | :--- | :--- |
-| **Wellfound** | `62` |
+| **Wellfound** | `63` |
 | **Y Combinator Jobs** | `27` |
 | **Greenhouse** | `14` |
 | **Workday** | `10` |
@@ -29,7 +29,7 @@
 
 | Classification | Count |
 | :--- | :--- |
-| **Major Job Board** | `73` |
+| **Major Job Board** | `74` |
 | **Suspicious** | `29` |
 | **Third-party Aggregator** | `11` |
 
@@ -39,7 +39,7 @@
 
 | Type | Count |
 | :--- | :--- |
-| **Unknown** | `71` |
+| **Unknown** | `72` |
 | **Remote** | `37` |
 | **Onsite** | `5` |
 
@@ -49,6 +49,7 @@
 
 | Job Title | Company | Location | Source | Application Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Machine Learning Engineer (LLMs), Capable of Creating an AI Model** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5385738-machine-learning-engineer-llms-capable-of-creating-an-ai-model) |
 | **Generative AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5383801-generative-ai-engineer) |
 | **Java AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5377282-python-ai-engineer-llm-apps-clone) |
 | **Node.js AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5377284-java-ai-engineer-spring-ai-clone) |
@@ -68,4 +69,3 @@
 | **Software Engineer - Full Stack** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/2810727-software-engineer-full-stack) |
 | **Agentic AI Engineer** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5086022-agentic-ai-engineer) |
 | **AI Engineer, Agents** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5199965-ai-engineer-agents) |
-| **Software Engineer, ManufexOS** | Indian AI / Tech Startup | India | Wellfound | [Apply Here](https://wellfound.com/jobs/5199979-software-engineer-manufexos) |
